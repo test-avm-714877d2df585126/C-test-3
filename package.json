@@ -1,0 +1,7 @@
+{
+  "name": "c-test-3",
+  "version": "1.0.0",
+  "dependencies": {
+    "vm2": "3.9.5"
+  }
+}
